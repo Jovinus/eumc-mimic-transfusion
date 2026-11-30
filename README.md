@@ -1,6 +1,6 @@
-# Early transfusion volume and clinical outcomes in critically ill patients
+# Quantifying the prognostic contribution of early transfusion volume in critically ill patients with explainable machine learning
 
-Analysis code for the manuscript *"Early transfusion volume and clinical outcomes in critically ill patients: a retrospective cohort study using explainable machine learning"* (MIMIC-IV v3.1).
+Analysis code for the manuscript *"Quantifying the prognostic contribution of early transfusion volume in critically ill patients with explainable machine learning: a retrospective cohort study"* (MIMIC-IV v3.1).
 
 This repository contains code only. MIMIC-IV data, and any file derived from it, are not included and must not be committed (PhysioNet credentialed data use agreement). Obtain MIMIC-IV v3.1 from <https://physionet.org/content/mimiciv/3.1/>.
 
@@ -53,7 +53,7 @@ python analysis/08_evaluate_v3.py <BASE>       # performance, calibration, ablat
 python analysis/09_association_v3.py <BASE>    # logistic regression, cluster-robust SE by patient
 python analysis/10_table1_v3.py <BASE>         # baseline characteristics
 python analysis/11_make_outputs_v3.py <BASE>   # Word tables and flow diagram
-python analysis/14_figures.py <BASE>           # Figures 2-6
+python analysis/14_figures.py <BASE>           # figures: Fig. 2, Fig. 3 and Supplementary Figs. S1-S3 of the manuscript
 ```
 
 Cohorts:
